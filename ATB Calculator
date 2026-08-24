@@ -1,0 +1,47 @@
+CrCl & Antibiotic Dose Calculator
+Cockcroft–Gault creatinine clearance with renal-dose guidance for commonly used antibiotics.
+Clinical decision support
+Patient data
+Age (years)
+
+Sex
+MaleFemale
+Height (cm)
+
+Actual body weight (kg)
+
+Serum creatinine (mg/dL)
+
+Weight for CrCl
+Auto (IBW/AdjBW logic)Actual weightIdeal body weightAdjusted body weight
+Auto logic: use actual weight if under IBW; IBW if ≤120% IBW; adjusted body weight if >120% IBW.
+JavaScript is not running. If this message stays visible, open the app as a normal hosted webpage in Safari/Chrome rather than an iOS file preview.
+Calculate
+Renal estimate
+— mL/min
+Enter patient data
+IBW
+—
+Adjusted BW
+—
+Weight used
+—
+Formula
+Cockcroft–Gault
+Important: Cockcroft–Gault is unreliable in rapidly changing kidney function, dialysis, pregnancy, extremes of muscle mass, and some critically ill patients. Use clinical judgment and drug-specific monitoring.
+Antibiotic renal dosing
+Antibiotic
+            Amoxicillin/clavulanate
+            Cefepime
+            Ceftazidime
+            Ciprofloxacin
+            Levofloxacin
+            Meropenem
+            Piperacillin/tazobactam
+            Trimethoprim-sulfamethoxazole
+            Vancomycin
+          
+Indication / severity
+Standard infectionSevere infection / sepsisCNS / high-inoculum infection
+Calculate CrCl to generate a dose suggestion.
+Dose suggestions are adult starting-point guidance only. Verify indication, organism/MIC, infusion strategy, hepatic function, dialysis modality, local antibiogram, and hospital protocol. Therapeutic drug monitoring is preferred for vancomycin and selected aminoglycoside regimens.
